@@ -1,8 +1,8 @@
 {
   "building": {
-    "label": "SpeakEasy",
-    "detail": "demo video in production",
-    "href": "https://speakeasyapp.tech"
+    "label": "Warp Pi",
+    "detail": "agent handoffs in a Warp fork",
+    "href": "https://github.com/esaba12/warp-pi-desktop"
   },
   "term": {
     "label": "Fall 2026",
