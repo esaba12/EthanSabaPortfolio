@@ -62,6 +62,7 @@
       "Gmail scan classifies recruiting email and advances applications automatically",
       "Reply drafts propose three open times from call hours minus calendar busy blocks",
       "Job-board aggregator with per-job AI fit analysis and deadline extraction",
+      "Interview prep with LeetCode sync, a spaced-repetition re-solve queue, and an AI coach that grades explanations without giving the answer",
       "Multi-tenant on Supabase; each user brings their own AI keys and is never billed for anyone else"
     ],
     "loop": "/videos/loops/recruiting-os.mp4",
@@ -164,6 +165,48 @@
     "loop": "/videos/loops/course-signal.mp4",
     "loopPoster": "/videos/loops/course-signal.jpg",
     "durationLabel": "0:18"
+  },
+  {
+    "slug": "lecture-lock",
+    "title": "Lecture Lock",
+    "summary": "A macOS app that locks your computer to the lecture you're watching until you're done. Every other app bounces you back, the browser is pinned to the lecture tab, and the lock survives Force Quit. It can unlock on a timer, at the end of a video, at a finished SQLBolt course, or after a new Accepted LeetCode submission.",
+    "tags": [
+      "Swift",
+      "AppKit",
+      "AppleScript"
+    ],
+    "category": "Desktop",
+    "year": 2026,
+    "links": {
+      "repo": "https://github.com/esaba12/lecture-lock"
+    },
+    "highlights": [
+      "Pins Chrome, Safari, Arc, Brave, or Edge to one tab; switching snaps back and closing it reopens it",
+      "Unlocks on a timer, at the end of a video, at a goal link or lesson, or on a new Accepted LeetCode submission",
+      "Comes back after Force Quit; the only clean exit is a typed phrase, and pasting it is blocked",
+      "Scheduled locks, breaks, a global hotkey, and streaks, with logic tests and a build check on every PR"
+    ]
+  },
+  {
+    "slug": "warp-pi",
+    "title": "Warp Pi",
+    "summary": "An experimental fork of the open-source Warp terminal, adding a native pane where coding agents run as separate conversations. One click hands a conversation to a fresh session at any point, even mid-stream or waiting on an approval. On a long test it cut the context sent to the model from 63 KB to 3.7 KB.",
+    "tags": [
+      "Rust",
+      "Agent Client Protocol",
+      "Pi"
+    ],
+    "category": "AI",
+    "year": 2026,
+    "links": {
+      "repo": "https://github.com/esaba12/warp-pi-desktop"
+    },
+    "highlights": [
+      "Two agent conversations stream, ask for write approval, and cancel independently in the native macOS app",
+      "Compact handoff works from idle, streaming, waiting-on-approval, and interrupted turns, with no extra model call",
+      "An interrupted write is recorded as an unknown outcome instead of being reported as done or failed",
+      "Checked headlessly against real Pi adapters and a loopback provider, so no login or billing is needed"
+    ]
   },
   {
     "slug": "outpost",
