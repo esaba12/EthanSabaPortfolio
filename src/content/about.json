@@ -7,7 +7,7 @@
     { "value": "40%+", "label": "faster front-end test suite after the migration I joined at Axonius" },
     { "value": "1,000+", "label": "people at Beverly Blends, the meetup I helped create" },
     { "value": "80 / 2,000+", "label": "selected for Birthright Israel Excel" },
-    { "value": "2", "label": "prizes at MHacks 2026 for SpeakEasy" }
+    { "value": "795", "label": "unit tests on SpeakEasy, built solo in a weekend at MHacks 2026" }
   ],
   "experiences": [
     { "id": "axonius", "title": "Software Engineering Intern", "company": "Axonius", "shortName": "Axonius", "period": "Jun 2026 to Aug 2026", "start": "2026-06", "end": "2026-08", "description": "Built internal developer tooling with MCP, Claude Skills, and LangGraph that turns low-priority Jira tickets into bug fixes. Helped migrate the front-end test suite, cutting its runtime by more than 40%, and shipped accessible shared front-end components." },

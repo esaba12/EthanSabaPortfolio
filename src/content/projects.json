@@ -13,14 +13,13 @@
     "category": "AI",
     "year": 2026,
     "featured": true,
-    "award": "MHacks 2026 · 2 prizes",
     "videoStatus": "in-progress",
     "links": {
       "demo": "https://speakeasyapp.tech",
       "repo": "https://github.com/esaba12/conversaton-practice"
     },
     "highlights": [
-      "Won Best Project Built with ElevenLabs and the .Tech domain prize at MHacks 2026",
+      "Built solo in a weekend at MHacks 2026 and live at speakeasyapp.tech",
       "Live talking-video counterpart (Tavus over Daily) voiced by ElevenLabs",
       "Private notes never reach the model: counterpart context is built from an allowlist",
       "About 795 unit tests plus Playwright; CI checks no secrets reach the client bundle"
