@@ -111,7 +111,7 @@
     },
     "highlights": [
       "Stripe through Supabase Edge Functions; only the webhook marks a donation paid",
-      "20 Postgres tables with row-level security on every one",
+      "10 Postgres tables with row-level security on every one",
       "Map discovery, RSVPs, potluck claiming, dinner threads, and reporting",
       "No-account /demo mode that runs the real flows for each role"
     ],
@@ -120,7 +120,7 @@
     "durationLabel": "0:29",
     "pitch": "A three-sided platform that funds and organizes Shabbat dinners in Tel Aviv: sponsors underwrite, hosts open their homes, attendees find a seat.",
     "metric": {
-      "value": "20",
+      "value": "10",
       "label": "Postgres tables, with row-level security on every one"
     },
     "callouts": [
