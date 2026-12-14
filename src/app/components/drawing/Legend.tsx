@@ -1,11 +1,11 @@
-import type { Callout } from '../../../types/project';
+import { isCalloutPlaced, type Callout } from '../../../types/project';
 
 /** Numbered key for a figure's callouts. Unplaced callouts get a "+" marker. */
 export default function Legend({ items }: { items: Callout[] }) {
   return (
     <ul className="m-0 grid list-none gap-2 p-0">
       {items.map((item, i) => {
-        const placed = item.x !== undefined && item.bx !== undefined;
+        const placed = isCalloutPlaced(item);
         return (
           <li key={item.text} className="grid grid-cols-[24px_1fr] items-start gap-3 text-[14px] text-brand-text-secondary">
             <span

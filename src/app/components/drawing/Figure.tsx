@@ -1,7 +1,7 @@
 'use client';
 
 import { useRef } from 'react';
-import type { Callout } from '../../../types/project';
+import { isCalloutPlaced, type Callout } from '../../../types/project';
 import { gsap, useGSAP, prefersReducedMotion } from '../../lib/motion-utils';
 
 interface FigureProps {
@@ -19,9 +19,7 @@ interface FigureProps {
  */
 export default function Figure({ number, title, callouts = [], children, className = '', aspect = 'video' }: FigureProps) {
   const rootRef = useRef<HTMLElement>(null);
-  const placed = callouts
-    .map((c, i) => ({ ...c, n: i + 1 }))
-    .filter((c) => c.x !== undefined && c.y !== undefined && c.bx !== undefined && c.by !== undefined);
+  const placed = callouts.map((c, i) => ({ ...c, n: i + 1 })).filter(isCalloutPlaced);
 
   useGSAP(
     () => {

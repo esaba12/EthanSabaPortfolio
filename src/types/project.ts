@@ -10,6 +10,15 @@ export interface Callout {
   by?: number;
 }
 
+/**
+ * A callout is drawn on the figure only when all four coordinates are present.
+ * The figure and its legend both read this, so a half-placed callout never shows a
+ * numbered balloon it cannot point at, or a number in the key with nothing on the figure.
+ */
+export function isCalloutPlaced(callout: Callout): boolean {
+  return callout.x !== undefined && callout.y !== undefined && callout.bx !== undefined && callout.by !== undefined;
+}
+
 export interface Project {
   slug: string;
   title: string;

@@ -72,7 +72,7 @@ function ProjectCell({ project, number, onWatch }: { project: Project; number: n
           {project.links.demo && <a href={project.links.demo} target="_blank" rel="noopener noreferrer" className={linkClass}>Live <ArrowUpRight size={14} aria-hidden="true" /><span className="sr-only">: {project.title} (opens in a new tab)</span></a>}
           {project.links.repo && <a href={project.links.repo} target="_blank" rel="noopener noreferrer" className={linkClass}>Code <ArrowUpRight size={14} aria-hidden="true" /><span className="sr-only">: {project.title} (opens in a new tab)</span></a>}
         </>}
-        {hasVideo && <button type="button" onClick={onWatch} className={linkClass}><Play size={12} aria-hidden="true" />Watch <span className="sr-only">{project.title} demo</span>{project.durationLabel && <span className="text-brand-text-muted">{project.durationLabel}</span>}</button>}
+        {hasVideo && <button type="button" onClick={onWatch} aria-label={`Watch ${project.title} demo${project.durationLabel ? `, ${project.durationLabel}` : ''}`} className={linkClass}><Play size={12} aria-hidden="true" />Watch {project.durationLabel && <span className="text-brand-text-muted">{project.durationLabel}</span>}</button>}
       </div>
       <div className="order-first">
         <Figure number={number} title={`${project.category} · ${project.year}`}>
