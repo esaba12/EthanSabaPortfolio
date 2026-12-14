@@ -3,6 +3,12 @@ import SheetHero from './components/drawing/SheetHero';
 import SectionHead from './components/drawing/SectionHead';
 import { SHEETS } from './lib/sheets';
 
+// Without this the 404 kept the home page title, so a mistyped URL read as the homepage
+// in tabs, history and search results. Next already sends noindex for this route.
+export const metadata = {
+  title: 'Sheet not found · Ethan Saba',
+};
+
 export default function NotFound() {
   return (
     <div className="px-4 pb-20 md:px-10">
