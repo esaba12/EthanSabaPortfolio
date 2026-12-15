@@ -2,13 +2,13 @@ import LiveDot from './LiveDot';
 import now from '../../../content/now.json';
 import creative from '../../../content/creative.json';
 
-/** Building / Listening / Term. Listening reads the first track on the Creative sheet. */
+/** Building / Listening / Next. Listening reads the first track on the Creative sheet. */
 export default function NowStrip() {
   const track = creative.music.tracks[0];
   const cells = [
     { key: 'Building', live: true, label: now.building.label, detail: now.building.detail, href: now.building.href },
     { key: 'Listening', live: false, label: track.title.split(' - ')[0], detail: track.artist, href: track.url },
-    { key: 'Term', live: false, label: now.term.label, detail: now.term.detail, href: undefined },
+    { key: 'Next', live: false, label: now.next.label, detail: now.next.detail, href: undefined },
   ];
 
   return (

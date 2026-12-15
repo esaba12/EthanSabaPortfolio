@@ -47,7 +47,7 @@
   },
   "music": {
     "title": "On repeat",
-    "description": "Mostly melodic house. Each track opens in Spotify.",
+    "description": "House, French electro, and whatever else I’m replaying. The links open in Spotify.",
     "tracks": [
       {
         "title": "New Sky - Live from Joshua Tree",
@@ -57,6 +57,30 @@
         "cover": "/creative/NewSky.jpeg",
         "duration": "5:27",
         "genre": "Melodic House"
+      },
+      {
+        "title": "Phantom Pt. II",
+        "artist": "Justice",
+        "platform": "spotify",
+        "url": "https://open.spotify.com/track/2A3emhzbZo7eSvEUtAm3ZS",
+        "duration": "3:20",
+        "genre": "French electro"
+      },
+      {
+        "title": "Face to Face / Short Circuit",
+        "artist": "Daft Punk",
+        "platform": "spotify",
+        "url": "https://open.spotify.com/track/0HqIRnmd1SA3RuB607hoo5",
+        "duration": "4:55",
+        "genre": "French house"
+      },
+      {
+        "title": "You Know You Like It (Tchami Remix)",
+        "artist": "AlunaGeorge, Tchami",
+        "platform": "spotify",
+        "url": "https://open.spotify.com/track/0OpcI3rARLsNWgVbPdwHD9",
+        "duration": "5:04",
+        "genre": "House"
       },
       {
         "title": "Silenced",

@@ -6,13 +6,13 @@ import CopyEmail from '../components/CopyEmail';
 
 export const metadata = {
   title: 'Contact · Sheet 04 · Ethan Saba',
-  description: 'Contact Ethan Saba about Summer 2027 software engineering and forward deployed engineering internships, AI, developer tools, and audio projects.',
+  description: 'Get in touch with Ethan Saba about AI, developer tools, or audio projects.',
 };
 
 export default function Contact() {
   return (
     <div className="px-4 pb-16 md:px-10">
-      <SheetHero sheet="04" sheetTitle="Contact" title="Contact" dimension="Summer 2027 · SWE and FDE internships" lede="I'm looking for a Summer 2027 internship in software engineering or forward deployed engineering. I'm also happy to talk with anyone building in AI, developer tools, or anything involving sound." glow="20% 10%" />
+      <SheetHero sheet="04" sheetTitle="Contact" title="Contact" dimension="Ann Arbor · Los Angeles" lede="I’m always up for talking about AI, developer tools, or sound. Send me a note." glow="20% 10%" />
       <div className="grid gap-16 pt-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.3fr)] lg:gap-12">
         <section aria-labelledby="channels" className="min-w-0">
           <SectionHead letter="A" tag="Channels" title="Find me here" id="channels" />

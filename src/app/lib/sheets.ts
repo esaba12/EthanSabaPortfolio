@@ -23,4 +23,4 @@ export function sheetFor(pathname: string | null): Sheet {
 }
 
 // Revision shown in the title block. Bump when the design changes.
-export const REVISION = '2026.11';
+export const REVISION = '2026.12';

@@ -24,10 +24,13 @@ const chakraPetch = Chakra_Petch({
   subsets: ["latin"],
 });
 
+const siteTitle = "Ethan Saba";
+const siteDescription = "I study computer science at Michigan and build software. I'll join Palantir in New York as a Forward Deployed Software Engineer intern in summer 2027.";
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.ethansaba.com"),
-  title: "Ethan Saba - Computer Science Student & Developer",
-  description: "Portfolio of Ethan Saba, Computer Science student at University of Michigan with interests in technology, real estate, and creative projects.",
+  title: siteTitle,
+  description: siteDescription,
   keywords: ["Ethan Saba", "Computer Science", "University of Michigan", "Developer", "Real Estate", "Portfolio"],
   authors: [{ name: "Ethan Saba" }],
   creator: "Ethan Saba",
@@ -40,25 +43,25 @@ export const metadata: Metadata = {
     ],
   },
   openGraph: {
-    title: "Ethan Saba - Computer Science Student & Developer",
-    description: "Portfolio of Ethan Saba, Computer Science student at University of Michigan with interests in technology, real estate, and creative projects.",
-    url: "https://ethansaba.com",
+    title: siteTitle,
+    description: siteDescription,
+    url: "https://www.ethansaba.com",
     siteName: "Ethan Saba Portfolio",
     type: "website",
     images: [
       {
-        url: "/logo.svg",
-        width: 200,
-        height: 200,
+        url: "/social-mark.png",
+        width: 400,
+        height: 400,
         alt: "Ethan Saba Logo",
       },
     ],
   },
   twitter: {
-    card: "summary_large_image",
-    title: "Ethan Saba - Computer Science Student & Developer",
-    description: "Portfolio of Ethan Saba, Computer Science student at University of Michigan with interests in technology, real estate, and creative projects.",
-    images: ["/logo.svg"],
+    card: "summary",
+    title: siteTitle,
+    description: siteDescription,
+    images: ["/social-mark.png"],
   },
 };
 

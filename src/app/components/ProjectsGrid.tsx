@@ -70,6 +70,7 @@ function ProjectCell({ project, number, onWatch }: { project: Project; number: n
       <div className="mt-auto flex flex-wrap items-center gap-x-5 gap-y-1">
         {privateCode ? <span className="label inline-flex items-center gap-2 text-brand-text-muted"><Lock size={12} aria-hidden="true" />Private code</span> : <>
           {project.links.demo && <a href={project.links.demo} target="_blank" rel="noopener noreferrer" className={linkClass}>Live <ArrowUpRight size={14} aria-hidden="true" /><span className="sr-only">: {project.title} (opens in a new tab)</span></a>}
+          {project.links.release && <a href={project.links.release} target="_blank" rel="noopener noreferrer" className={linkClass}>Download <ArrowUpRight size={14} aria-hidden="true" /><span className="sr-only">: {project.title} (opens in a new tab)</span></a>}
           {project.links.repo && <a href={project.links.repo} target="_blank" rel="noopener noreferrer" className={linkClass}>Code <ArrowUpRight size={14} aria-hidden="true" /><span className="sr-only">: {project.title} (opens in a new tab)</span></a>}
         </>}
         {hasVideo && <button type="button" onClick={onWatch} className={linkClass}><Play size={12} aria-hidden="true" />Watch <span className="sr-only">{project.title} demo</span>{project.durationLabel && <span className="text-brand-text-muted">{project.durationLabel}</span>}</button>}

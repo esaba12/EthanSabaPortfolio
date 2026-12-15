@@ -22,13 +22,19 @@ function monthIndex(date: string) {
   return (year - about.timeline.startYear) * 12 + month - 1;
 }
 
+const timelineDate = new Intl.DateTimeFormat('en-US', {
+  month: 'short',
+  year: 'numeric',
+  timeZone: 'UTC',
+}).format(new Date(`${about.timeline.asOf}-01T00:00:00Z`));
+
 function RecordTimeline() {
   const months = (about.timeline.endYear - about.timeline.startYear + 1) * 12;
   return (
     <div className="mb-12" aria-label={`Experience timeline, ${about.timeline.startYear} to ${about.timeline.endYear}`}>
       <div className="mb-5 flex flex-wrap justify-between gap-3">
         <span className="label text-brand-annot">Work / leadership</span>
-        <span className="label text-brand-text-muted">As of Nov 2026 · spans link to details</span>
+        <span className="label text-brand-text-muted">As of {timelineDate} · spans link to details</span>
       </div>
       <div className="hidden md:block">
         <div className="mb-4 flex justify-between border-b border-brand-annot pb-3 font-mono text-xs text-brand-annot"><span>Jan 2025</span><span>Jan 2026</span><span>Dec 2026</span></div>

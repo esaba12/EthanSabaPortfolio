@@ -177,7 +177,8 @@
     "category": "Desktop",
     "year": 2026,
     "links": {
-      "repo": "https://github.com/esaba12/lecture-lock"
+      "repo": "https://github.com/esaba12/lecture-lock",
+      "release": "https://github.com/esaba12/lecture-lock/releases/latest"
     },
     "highlights": [
       "Pins Chrome, Safari, Arc, Brave, or Edge to one tab; switching snaps back and closing it reopens it",

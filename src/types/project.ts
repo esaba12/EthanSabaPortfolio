@@ -48,6 +48,7 @@ export interface Project {
   links: {
     demo?: string;
     repo?: string;
+    release?: string;
   };
   highlights: string[];
 }

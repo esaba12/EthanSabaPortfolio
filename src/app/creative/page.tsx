@@ -24,9 +24,9 @@ export default function Creative() {
       <section aria-labelledby="music">
         <SectionHead letter="B" tag="Listening notes" title={creativeData.music.title} id="music" note={creativeData.music.description} />
         {featured && <div className="mb-10 grid items-center gap-8 border-y border-brand-border py-8 md:grid-cols-[minmax(0,280px)_1fr] lg:gap-12">
-          <div className="w-full max-w-[280px]">
+          {featured.cover && <div className="w-full max-w-[280px]">
             <Figure number={2} title="On repeat" aspect="square"><Image src={featured.cover} alt={`Cover art for ${featured.title}`} fill sizes="280px" className="object-cover" /></Figure>
-          </div>
+          </div>}
           <div>
             <p className="label text-brand-annot">01 · {featured.genre} · {featured.duration}</p>
             <h3 className="mt-4 max-w-[22ch] font-display text-3xl font-bold leading-tight sm:text-5xl">{featured.title}</h3>
