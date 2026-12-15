@@ -190,6 +190,9 @@
   {
     "slug": "warp-pi",
     "title": "Warp Pi",
+    "video": "/videos/warp-pi.mp4",
+    "videoPoster": "/videos/warp-pi-poster.jpg",
+    "durationLabel": "0:13",
     "summary": "An experimental fork of the open-source Warp terminal, adding a native pane where coding agents run as separate conversations. One click hands a conversation to a fresh session at any point, even mid-stream or waiting on an approval. On a long test it cut the context sent to the model from 63 KB to 3.7 KB.",
     "tags": [
       "Rust",

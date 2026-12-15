@@ -29,3 +29,9 @@ Run a production build and copy checks, then verify the affected routes and asse
 - Lecture Lock v1.2 has a downloadable ZIP. The portfolio points to its latest release, and the logic tests passed from a clean source snapshot. Start capture in an isolated Mac setup before activating any lock.
 - For the Warp Pi capture, open two fixture panes with distinct prompts, then hand the first to a fresh session. Use the loopback checks in the Warp Pi README as the starting point. Save the clip only after replay confirms both panes and the handoff are legible.
 - SpeakEasy capture starts with demo-account and Tavus allowance checks. The existing recorder files stay in their original worktree.
+
+## Demo capture pass
+
+- Warp Pi now has a 13-second captioned demo on the Projects page. It records the native macOS debug app sending a task to the local Pi fixture, handing off to a fresh conversation and reopening the source. The fixture log confirmed that the handoff request included the original task. The capture uses a disposable app profile and a loopback provider. Production playback was verified in the Projects dialog at 1280 × 720.
+- The previous SpeakEasy capture shows a usable fictional Jordan briefing, but the call was interrupted before there was any recap. Keep the briefing as edit reference. For the next take, ask Jordan to move one project, let Jordan push back once, then say “I can move the date, and I still need one project off my plate.” End the call and capture the recap. Confirm the account has Tavus minutes before starting. A single fresh take needs both a successful two-way call and the recap before adding a Watch button.
+- Lecture Lock v1.2 was downloaded and its ZIP passed an integrity check. The next capture should show the timer, an attempted app switch and the return to the lecture in an isolated Mac session. Keep the recovery phrase ready before starting. The active Lecture Lock processes on this Mac were left alone.
